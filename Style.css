@@ -1,0 +1,61 @@
+/* No tags and needed linking to html file*/
+body{
+    background-image: url(/assets/sova.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    font-size: xx-large;
+    width: fit-content; 
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec div {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.sec div:hover {
+    color: rgb(33, 202, 50);
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.sec div:active {
+    color: rgb(237, 6, 6);
+}
+
+.sec div{
+    display: flex;
+    width: 22vw;
+    justify-content: center;
+    gap: 20px;
+}
+
+#thisbutton{
+    padding: 10px;
+    margin: 20px;
+    width: 150px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.1s ease-in-out;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+#thisbutton:active{
+    background-color: blueviolet;
+    transform: scale(0.99);
+    color: red;
+}
+
+body {
+  min-height: 100vh;
+  overflow-y: scroll;
+}
